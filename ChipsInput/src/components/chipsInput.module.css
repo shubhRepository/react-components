@@ -1,0 +1,24 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input {
+  padding: 8px;
+  width: 200px;
+}
+
+.chips-list {
+  display: flex;
+  gap: 4px;
+  width: 50%;
+  flex-wrap: wrap;
+}
+
+.chip {
+  list-style: none;
+  padding: 8px;
+  background-color: #d8d8d8;
+  border-radius: 15px;
+}
